@@ -1,0 +1,26 @@
+{
+    "name": "rsroute",
+    "version": "0.1.0",
+    "type": "module",
+    "main": "./src/index.js",
+    "scripts": {
+        "lint": "eslint src test",
+        "typecheck": "tsc --noEmit --checkJs --allowJs --module nodenext src/*.js",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "exports": {
+        ".": "./src/index.js",
+        "./urls": "./src/urls.js",
+        "./base": "./src/base.js",
+        "./gptAgent": "./src/gptAgent.js",
+        "./package.json": "./package.json"
+    },
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.16.0",
+        "globals": "^17.14.0",
+        "nock": "^15.0.7",
+        "vitest": "^4.1.12"
+    }
+}
